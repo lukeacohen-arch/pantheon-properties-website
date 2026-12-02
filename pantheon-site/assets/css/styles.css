@@ -313,6 +313,7 @@ a:hover { color: var(--navy-700); }
     linear-gradient(0deg, rgb(6 20 38 / 0.55) 0%, transparent 35%);
 }
 .hero--photo::before { opacity: 0.5; }
+.hero--properties .hero-media img { object-position: 50% 58%; }
 @media (max-width: 760px) {
   .hero--photo::after { background: linear-gradient(180deg, rgb(6 20 38 / 0.8) 0%, rgb(6 20 38 / 0.72) 60%, rgb(6 20 38 / 0.9) 100%); }
 }

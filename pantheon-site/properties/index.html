@@ -30,6 +30,7 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/img/hero-properties-1280.webp" imagesrcset="/assets/img/hero-properties-800.webp 800w, /assets/img/hero-properties-1280.webp 1280w, /assets/img/hero-properties-2000.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/styles.css">
 
 <noscript><style>.nav-toggle{display:none}.site-nav{display:block;position:static;box-shadow:none}</style></noscript>
@@ -47,7 +48,11 @@
   </div>
 </header>
 <main id="main">
-<section class="hero hero--page">
+<section class="hero hero--page hero--photo hero--properties">
+  <picture class="hero-media">
+    <source type="image/webp" srcset="/assets/img/hero-properties-800.webp 800w, /assets/img/hero-properties-1280.webp 1280w, /assets/img/hero-properties-2000.webp 2000w" sizes="100vw">
+    <img src="/assets/img/hero-properties-1280.jpg" width="1280" height="720" alt="Aerial view of Manhattan’s Upper West Side, Central Park and the reservoir at sunset, looking north toward the Hudson River" fetchpriority="high" decoding="async">
+  </picture>
   <div class="container hero-inner">
     <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Properties</span></li></ol></nav>
     <h1>Properties in New Jersey and the New York metro area</h1>
