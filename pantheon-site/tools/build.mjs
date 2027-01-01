@@ -70,10 +70,10 @@ const properties = [
     slug: "3200-liberty-avenue", name: "3200 Liberty Avenue", city: "North Bergen", state: "nj",
     img: UP + "2023/07/3200-Building-aerial.jpg", hero: UP + "2023/07/3200-Building-aerial.jpg",
     sf: "≈204,950 SF", sfNum: 204950, land: "8.797 acres", acres: 8.797, ceiling: "15–22 ft", parking: "Ample", loading: null,
-    status: "available",
+    status: "leased",
     desc: "A multi-unit industrial complex of approximately 204,950 SF on 8.797 acres in North Bergen, New Jersey, with ceiling heights from 15 to 22 feet and ample parking.",
     units: [U("1A", 25317), U("1B", 20741), U("1CW", 7503), U("2A", 28042), U("2B", 7010), U("2C", 9588),
-      U("3", 30714), U("4", 41324), U("5LN", 14700, true), U("5M", 14923), U("6", 6324)],
+      U("3", 30714), U("4", 41324), U("5LN", 14700), U("5M", 14923), U("6", 6324)],
   },
   {
     slug: "280-wilson-avenue", name: "280 Wilson Avenue", city: "Newark", state: "nj",
